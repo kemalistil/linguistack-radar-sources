@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T18:28:55.284Z",
+  "generatedAt": "2026-11-28T18:46:15.038Z",
   "items": [
     {
       "title": "Translator — European Commission, Luxembourg (EC-2026-DGT-531074)",
@@ -28,6 +28,21 @@
       "publishedAt": "2026-11-25",
       "expiresAt": "2026-12-21T12:00:00Z",
       "id": "dot:2026-11-28:005",
+      "collectedBy": "chatgpt-dot"
+    },
+    {
+      "title": "On-site Healthcare Interpreting — Munich Municipal Supplier Tender",
+      "url": "https://ted.europa.eu/en/notice/-/detail/813658-2026",
+      "sector": "translation",
+      "summary": "Munich’s health department seeks a provider for on-site community interpreting at municipal and affiliated health facilities, with booking and billing arrangements. Adapted from © European Union, TED 813658-2026.",
+      "source": "TED – Munich Health Department",
+      "skills": [
+        "interpreting"
+      ],
+      "remoteStatus": "onsite",
+      "publishedAt": "2026-11-23",
+      "expiresAt": "2026-12-21T12:00:00+01:00",
+      "id": "dot:2026-11-28:008",
       "collectedBy": "chatgpt-dot"
     },
     {
@@ -85,6 +100,22 @@
       "publishedAt": "2026-11-04",
       "expiresAt": "2026-12-07T11:00:00Z",
       "id": "dot:2026-11-28:006",
+      "collectedBy": "chatgpt-dot"
+    },
+    {
+      "title": "Macedonian-to-Turkish and Albanian Textbook Translation — North Macedonia Supplier Tender",
+      "url": "https://ted.europa.eu/en/notice/-/detail/766346-2026",
+      "sector": "translation",
+      "summary": "Lot 1 covers translation, proofreading and editorial review of secondary vocational textbooks for the Ministry of Education and Science. The separate print-preparation lot is not covered by this listing. Adapted from © European Union, TED 766346-2026.",
+      "source": "TED – North Macedonia Ministry of Education and Science",
+      "skills": [
+        "document_translation",
+        "proofreading"
+      ],
+      "remoteStatus": "unknown",
+      "publishedAt": "2026-11-04",
+      "expiresAt": "2026-12-02T10:00:00+01:00",
+      "id": "dot:2026-11-28:009",
       "collectedBy": "chatgpt-dot"
     },
     {

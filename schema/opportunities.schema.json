@@ -1,0 +1,133 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/kemalistil/linguistack-radar-sources/main/schema/opportunities.schema.json",
+  "title": "Linguistack Freelance Radar — external opportunities file",
+  "description": "Version 1. Read by the Linguistack public Radar showcase. The reader also applies rules a schema cannot express (see CONTRACT.md): translation-intent check, duplicate URLs/ids, future/expired dates, verified-domain display permission.",
+  "type": "object",
+  "required": [
+    "version",
+    "items"
+  ],
+  "additionalProperties": true,
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "generatedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "items": {
+      "type": "array",
+      "maxItems": 500,
+      "items": {
+        "$ref": "#/$defs/item"
+      }
+    }
+  },
+  "$defs": {
+    "item": {
+      "type": "object",
+      "required": [
+        "title",
+        "url",
+        "sector"
+      ],
+      "additionalProperties": true,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9._:-]{1,120}$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 200
+        },
+        "url": {
+          "type": "string",
+          "pattern": "^https://[^/@\\s]+/",
+          "maxLength": 600
+        },
+        "source": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "sector": {
+          "type": "string",
+          "enum": [
+            "translation",
+            "software",
+            "ai_data",
+            "design",
+            "marketing",
+            "content",
+            "education",
+            "architecture",
+            "finance",
+            "consulting",
+            "media",
+            "local_services",
+            "legal",
+            "real_estate",
+            "tourism",
+            "audio",
+            "admin_support",
+            "engineering",
+            "ecommerce"
+          ]
+        },
+        "summary": {
+          "type": "string",
+          "maxLength": 400
+        },
+        "skills": {
+          "type": "array",
+          "maxItems": 5,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]{1,39}$"
+          }
+        },
+        "remoteStatus": {
+          "enum": [
+            "remote",
+            "onsite",
+            "hybrid",
+            "unknown"
+          ]
+        },
+        "publishedAt": {
+          "type": "string",
+          "maxLength": 40,
+          "anyOf": [
+            {
+              "format": "date"
+            },
+            {
+              "format": "date-time"
+            }
+          ],
+          "description": "ISO 8601 date or date-time"
+        },
+        "expiresAt": {
+          "type": "string",
+          "maxLength": 40,
+          "anyOf": [
+            {
+              "format": "date"
+            },
+            {
+              "format": "date-time"
+            }
+          ],
+          "description": "ISO 8601 date or date-time"
+        },
+        "collectedBy": {
+          "type": "string",
+          "maxLength": 60
+        }
+      }
+    }
+  }
+}

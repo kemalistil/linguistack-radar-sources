@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T14:47:40.484Z",
+  "generatedAt": "2026-11-28T15:46:55.335Z",
   "items": [
     {
       "title": "Translator — European Commission, Luxembourg (EC-2026-DGT-531074)",
@@ -69,6 +69,22 @@
         "proofreading"
       ],
       "id": "dot:2026-11-28:003",
+      "collectedBy": "chatgpt-dot"
+    },
+    {
+      "title": "Interpreting and Written Translation — Syddjurs Municipality Supplier Tender",
+      "url": "https://app.mercell.com/tender/-1815867908/EU-udbud-p%C3%A5-levering-af-tolkeservice-til-Syddjurs-Kommune",
+      "sector": "translation",
+      "summary": "Syddjurs Municipality, Denmark, seeks written translation and in-person, telephone and video interpreting. Bids must be in Danish. Adapted from © European Union, TED notice 765707-2026 (https://ted.europa.eu/da/notice/765707-2026/pdf).",
+      "source": "Mercell – Syddjurs Municipality",
+      "skills": [
+        "document_translation",
+        "interpreting"
+      ],
+      "remoteStatus": "unknown",
+      "publishedAt": "2026-11-04",
+      "expiresAt": "2026-12-07T11:00:00Z",
+      "id": "dot:2026-11-28:006",
       "collectedBy": "chatgpt-dot"
     }
   ]

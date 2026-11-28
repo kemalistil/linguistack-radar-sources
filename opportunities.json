@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T15:46:55.335Z",
+  "generatedAt": "2026-11-28T16:50:04.775Z",
   "items": [
     {
       "title": "Translator — European Commission, Luxembourg (EC-2026-DGT-531074)",
@@ -85,6 +85,18 @@
       "publishedAt": "2026-11-04",
       "expiresAt": "2026-12-07T11:00:00Z",
       "id": "dot:2026-11-28:006",
+      "collectedBy": "chatgpt-dot"
+    },
+    {
+      "title": "Legal Translation Supplier Framework — Germany’s Federal Office of Justice",
+      "url": "https://www.evergabe-online.de/tenderdetails.html?id=883851",
+      "sector": "translation",
+      "summary": "Germany’s Federal Office of Justice seeks one agency for a four-year framework covering mainly legal translation into and from German. Electronic bids must be in German. Source: German federal procurement notice data (CC0), notice 36da9733-ed61-483f-b77c-28daadadb994.",
+      "source": "Bundesamt für Justiz – e-Vergabe",
+      "publishedAt": "2026-11-03",
+      "expiresAt": "2026-12-02T23:59:00+01:00",
+      "remoteStatus": "unknown",
+      "id": "dot:2026-11-28:007",
       "collectedBy": "chatgpt-dot"
     }
   ]

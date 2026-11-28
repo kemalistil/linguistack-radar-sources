@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T16:50:04.775Z",
+  "generatedAt": "2026-11-28T18:28:55.284Z",
   "items": [
     {
       "title": "Translator — European Commission, Luxembourg (EC-2026-DGT-531074)",
@@ -73,10 +73,10 @@
     },
     {
       "title": "Interpreting and Written Translation — Syddjurs Municipality Supplier Tender",
-      "url": "https://app.mercell.com/tender/-1815867908/EU-udbud-p%C3%A5-levering-af-tolkeservice-til-Syddjurs-Kommune",
+      "url": "https://ted.europa.eu/en/notice/-/detail/765707-2026",
       "sector": "translation",
-      "summary": "Syddjurs Municipality, Denmark, seeks written translation and in-person, telephone and video interpreting. Bids must be in Danish. Adapted from © European Union, TED notice 765707-2026 (https://ted.europa.eu/da/notice/765707-2026/pdf).",
-      "source": "Mercell – Syddjurs Municipality",
+      "summary": "Syddjurs Municipality, Denmark, seeks written translation and in-person, telephone and video interpreting. Bids must be in Danish. Adapted from © European Union, TED notice 765707-2026.",
+      "source": "TED – Syddjurs Kommune",
       "skills": [
         "document_translation",
         "interpreting"
@@ -89,10 +89,10 @@
     },
     {
       "title": "Legal Translation Supplier Framework — Germany’s Federal Office of Justice",
-      "url": "https://www.evergabe-online.de/tenderdetails.html?id=883851",
+      "url": "https://ted.europa.eu/en/notice/-/detail/762694-2026",
       "sector": "translation",
-      "summary": "Germany’s Federal Office of Justice seeks one agency for a four-year framework covering mainly legal translation into and from German. Electronic bids must be in German. Source: German federal procurement notice data (CC0), notice 36da9733-ed61-483f-b77c-28daadadb994.",
-      "source": "Bundesamt für Justiz – e-Vergabe",
+      "summary": "Germany’s Federal Office of Justice seeks one agency for a four-year framework covering mainly legal translation into and from German. Electronic bids must be in German. Adapted from © European Union, TED notice 762694-2026.",
+      "source": "TED – Bundesamt für Justiz",
       "publishedAt": "2026-11-03",
       "expiresAt": "2026-12-02T23:59:00+01:00",
       "remoteStatus": "unknown",

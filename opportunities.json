@@ -1,5 +1,47 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T00:00:00Z",
-  "items": []
+  "generatedAt": "2026-11-28T13:44:00.000Z",
+  "items": [
+    {
+      "title": "Translator — European Commission, Luxembourg (EC-2026-DGT-531074)",
+      "url": "https://eu-careers.europa.eu/jobs/translator-1_en",
+      "sector": "translation",
+      "summary": "Translation contract staff position, grade FG IV, at the European Commission Directorate-General for Translation in Luxembourg. Adapted factual summary; © European Union, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+      "source": "European Union – EU Careers",
+      "publishedAt": "2026-11-25",
+      "expiresAt": "2026-12-08T12:00:00+01:00",
+      "remoteStatus": "unknown",
+      "id": "dot:2026-11-28:001",
+      "collectedBy": "chatgpt-dot"
+    },
+    {
+      "title": "Translator — Hungarian Unit, European Commission (EC/2026/DGT/531501)",
+      "url": "https://eu-careers.europa.eu/jobs/translator-0_en",
+      "sector": "translation",
+      "summary": "Translation contract staff position, grade FG IV, in the Hungarian Unit of the Directorate-General for Translation in Luxembourg. Adapted factual summary; © European Union, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+      "source": "European Union – EU Careers",
+      "publishedAt": "2026-11-20",
+      "expiresAt": "2026-12-04T12:00:00+01:00",
+      "remoteStatus": "unknown",
+      "id": "dot:2026-11-28:002",
+      "collectedBy": "chatgpt-dot"
+    },
+    {
+      "title": "Translator/Interpreter — EU Delegation to Ukraine, Kyiv (Ref. 450999)",
+      "url": "https://www.eeas.europa.eu/node/469296_uk?s=232",
+      "sector": "translation",
+      "summary": "English–Ukrainian translation and interpreting for the EU Delegation in Kyiv, including diplomatic, legal and technical work. Indefinite local-agent employment; right to work in Ukraine required. Adapted factual summary; © European Union – EEAS.",
+      "source": "European Union – EEAS",
+      "publishedAt": "2026-11-11",
+      "expiresAt": "2026-12-01",
+      "remoteStatus": "unknown",
+      "skills": [
+        "interpreting",
+        "document_translation",
+        "proofreading"
+      ],
+      "id": "dot:2026-11-28:003",
+      "collectedBy": "chatgpt-dot"
+    }
+  ]
 }

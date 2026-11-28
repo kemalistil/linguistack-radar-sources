@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T13:44:00.000Z",
+  "generatedAt": "2026-11-28T14:35:06.976Z",
   "items": [
     {
       "title": "Translator — European Commission, Luxembourg (EC-2026-DGT-531074)",
@@ -24,6 +24,18 @@
       "expiresAt": "2026-12-04T12:00:00+01:00",
       "remoteStatus": "unknown",
       "id": "dot:2026-11-28:002",
+      "collectedBy": "chatgpt-dot"
+    },
+    {
+      "title": "Translator, Bulgarian-language unit — European Commission, Brussels (EC-2026-DGT-531072)",
+      "url": "https://eu-careers.europa.eu/jobs/translator_en",
+      "sector": "translation",
+      "summary": "FG IV contract staff position with the European Commission Directorate-General for Translation’s Bulgarian-language unit in Brussels. Adapted factual summary; © European Union, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+      "source": "European Union – EU Careers",
+      "publishedAt": "2026-11-18",
+      "expiresAt": "2026-12-04T12:00:00+01:00",
+      "remoteStatus": "unknown",
+      "id": "dot:2026-11-28:004",
       "collectedBy": "chatgpt-dot"
     },
     {

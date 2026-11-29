@@ -1,7 +1,23 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T18:46:15.038Z",
+  "generatedAt": "2026-11-29T15:45:24.291Z",
   "items": [
+    {
+      "title": "Turkish Translation and Interpreting — Wuppertal Police Supplier Framework (Lot 36)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/824014-2026",
+      "sector": "translation",
+      "summary": "Lot 36 covers Turkish written translation and interpreting for Polizeipräsidium Wuppertal under procedure 2026-008. Bids must be submitted electronically in German. Consult the tender documents for authorization and reliability screening requirements. Adapted from © European Union, TED notice 824014-2026.",
+      "source": "TED – Polizeipräsidium Wuppertal",
+      "skills": [
+        "document_translation",
+        "interpreting"
+      ],
+      "remoteStatus": "unknown",
+      "publishedAt": "2026-11-26",
+      "expiresAt": "2026-12-30T12:00:00+01:00",
+      "id": "dot:2026-11-29:001",
+      "collectedBy": "chatgpt-dot"
+    },
     {
       "title": "Translator — European Commission, Luxembourg (EC-2026-DGT-531074)",
       "url": "https://eu-careers.europa.eu/jobs/translator-1_en",

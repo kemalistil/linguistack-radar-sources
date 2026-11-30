@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://raw.githubusercontent.com/kemalistil/linguistack-radar-sources/main/schema/opportunities.schema.json",
   "title": "Linguistack Freelance Radar — external opportunities file",
-  "description": "Version 1. Read by the Linguistack public Radar showcase. The reader also applies rules a schema cannot express (see CONTRACT.md): translation-intent check, duplicate URLs/ids, future/expired dates, verified-domain display permission.",
+  "description": "Version 1. Read by the Linguistack public Radar showcase. The reader also applies rules a schema cannot express (see CONTRACT.md): translation-intent check, duplicate URLs/ids, future/expired dates, verified-domain display permission. V2 optional fields remain additive in version 1. The reader applies a rolling 30-day limit (publishedAt, else generatedAt), rejects detected e-mail/phone personal_data, and uses operator-configured source attribution. Never include personal data; JSON Schema alone cannot prove absence or verify reuse rights.",
   "type": "object",
   "required": [
     "version",
@@ -126,6 +126,58 @@
         "collectedBy": {
           "type": "string",
           "maxLength": 60
+        },
+        "employmentType": {
+          "type": "string",
+          "enum": [
+            "freelance_project",
+            "full_time",
+            "part_time",
+            "contract",
+            "interpreting_assignment",
+            "roster_application",
+            "unknown"
+          ],
+          "description": "Only a type explicitly stated by the post; omit or unknown otherwise."
+        },
+        "languagePairs": {
+          "type": "array",
+          "maxItems": 6,
+          "uniqueItems": true,
+          "items": {
+            "type": "object",
+            "required": [
+              "from",
+              "to"
+            ],
+            "properties": {
+              "from": {
+                "type": "string",
+                "pattern": "^[a-z]{2,3}$"
+              },
+              "to": {
+                "type": "string",
+                "pattern": "^[a-z]{2,3}$"
+              }
+            },
+            "additionalProperties": false
+          },
+          "description": "Explicit direction only; from and to must differ (reader validation)."
+        },
+        "location": {
+          "type": "object",
+          "properties": {
+            "country": {
+              "type": "string",
+              "pattern": "^[A-Z]{2}$"
+            },
+            "city": {
+              "type": "string",
+              "maxLength": 60
+            }
+          },
+          "additionalProperties": false,
+          "description": "Source-stated country/city only; omit unknown values and never include personal contact information."
         }
       }
     }

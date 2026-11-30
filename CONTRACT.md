@@ -31,6 +31,9 @@ Machine-readable schema: [`schema/opportunities.schema.json`](schema/opportuniti
 | `remoteStatus` | no | `remote`, `onsite`, `hybrid` or `unknown`. |
 | `publishedAt` | no | ISO date of the post (not the date you found it). More than one day in the future → rejected. |
 | `expiresAt` | no | ISO deadline/closing date. Past → rejected; also re-checked while cached. |
+| `employmentType` | no | `freelance_project`, `full_time`, `part_time`, `contract`, `interpreting_assignment`, `roster_application` or `unknown`. Use only the type explicitly stated by the post; omit or use `unknown` otherwise. |
+| `languagePairs` | no | Up to 6 unique `{ "from": "en", "to": "tr" }` pairs, lowercase ISO 639-1/2 codes (2–3 letters), different source and target. Do not infer direction from a general language requirement. |
+| `location` | no | `{ "country": "TR", "city": "Antalya" }`; optional country (uppercase ISO 3166-1 alpha-2) and city (≤60 characters). Omit unknown values; never infer country from the language. |
 | `collectedBy` | no | Agent name (e.g. `chatgpt-dot`); never shown. |
 
 Unknown extra fields are ignored.
@@ -50,18 +53,21 @@ mixed titles ("Customer support with translation tasks") are rejected as `transl
 
 ## Other reader rules
 
+- Items older than **30 days** by `publishedAt` (otherwise file `generatedAt`) are rejected as `stale`; age and deadline are re-checked while cached. Never refresh a post’s age by changing its publication date. Keep a genuine publication date whenever available.
+- No personal data anywhere in an item: no e-mail addresses, phone numbers, personal names, messenger handles or private profile links. The reader rejects detected e-mail/phone patterns in title, summary or source as `personal_data`; validation is not proof that an item is free of personal data.
 - Duplicates (same normalized URL or same `id`) are skipped; a URL Linguistack already shows is not repeated.
 - Display permission is per source domain: an item appears only if Linguistack has verified that domain and allowed
   public link cards. New domains appear in the Linguistack operator panel for review.
 - Only sectors active in Linguistack are shown (currently: translation only). Other sectors are accepted but not shown.
-- The page shows link cards only: title, source, sector tags, date, original link.
+- The page shows link cards only: title, source, sector tags, date, original link, stated work/language/location metadata and source attribution. It never publishes the summary.
+- Check the original source’s reuse notice and each post’s exceptions before adding an item. Required attribution must be configured by the owner per source in Banana (terms URL, evidence note and attribution); the reader uses that source record, not agent-provided attribution text. Notify the owner when the required attribution changes; public access alone is not reuse permission. Keep adaptations factual and ensure the owner can disclose changes where required.
 - Cache: the file is re-read about every 30 minutes (ETag supported). If it cannot be read or is invalid, the last good
   copy is used for up to 24 hours. A broken file never breaks the Linguistack page.
 
 ## Rejection reasons (shown to the Linguistack operator as counts)
 
 `not_object`, `title`, `url`, `id`, `sector_missing`, `sector`, `not_translation`, `translation_ambiguous`, `date`,
-`future_date`, `expired`, `duplicate`. File-level: `EXTERNAL_FEED_JSON_INVALID`, `EXTERNAL_FEED_SCHEMA_INVALID`,
+`future_date`, `expired`, `stale`, `personal_data`, `duplicate`. File-level: `EXTERNAL_FEED_JSON_INVALID`, `EXTERNAL_FEED_SCHEMA_INVALID`,
 `EXTERNAL_FEED_VERSION_UNSUPPORTED`, `SAFE_FETCH_TOO_LARGE`, `SAFE_FETCH_TIMEOUT`, `SAFE_FETCH_STATUS`.
 
 ## Changes to this contract
